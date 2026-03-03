@@ -19,5 +19,5 @@ from: alpine:3.18
 import:
 - image: build
   add: /goapp
-  top: /goapp
+  to: /goapp
   after: install  
