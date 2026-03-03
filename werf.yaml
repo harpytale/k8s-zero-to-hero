@@ -8,10 +8,10 @@ git:
   to: /app
 shell:
   install:
-  - cd: /app
+  - cd /app
   - go mod download
   setup:
-  - cd: /app
+  - cd /app
   - go build -o /goapp cmd/main.go
 ---
 image: app
